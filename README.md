@@ -22,25 +22,6 @@ A solução permite:
 
 ---
 
-## 👥 Alunos integrantes da equipe
-
-- Iago de Lara Cotta Monteiro  
-- João Vitor Heleno Marinho  
-- Gabriel Máximo de Castro  
-- Luan Henrique  
-- Ítalo Vinhas Antunes Silva  
-- Pedro Vieira  
-
----
-
-## 👨‍🏫 Professores responsáveis
-
-- Michelle Hanne  
-- Luiz Carlos  
-- Nelson  
-
----
-
 ## Principais tecnologias
 Para garantir escalabilidade e manutenção simplificada, utilizamos o que há de mais moderno no ecossistema Web:
 
