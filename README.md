@@ -1,6 +1,6 @@
 # SERV’IN
 
-O **SERV’IN** é um sistema desenvolvido no contexto da disciplina de Engenharia de Software da PUC Minas com o objetivo principal de auxiliar e otimizar o processo de credenciamento de trabalhadores em eventos.
+O **SERV’IN** é um sistema com o objetivo principal de auxiliar e otimizar o processo de credenciamento de trabalhadores em eventos.
 
 Atualmente, esse processo é realizado por meio de planilhas compartilhadas, o que torna a operação:
 - Lenta  
